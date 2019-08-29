@@ -1,0 +1,15 @@
+# Ejb demo for openshift with wildfly 16
+EJBDemoParent is parent project for build only.
+It has 3 modules EJBDemoEJB, EJBDemoWEB, EJBDemoEAR
+### EJBDemoEJB
+Main java project with server beans.
+MySessionBean with schedule call others beans.
+MyMessageBean - queue 
+MyTopicMessageBean1 and 2 - topic 
+### EJBDemoWeb
+Caller of server beans with 3 servlets:
+/QueueServlet sends queue
+/TopicServlet ... topic
+/BeanServlet calls getData
+
+
