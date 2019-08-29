@@ -11,5 +11,9 @@ Caller of server beans with 3 servlets:
 /QueueServlet sends queue
 /TopicServlet ... topic
 /BeanServlet calls getData
+There is beans installation file install-jms.xml also.
+### EJBDemoEAR
+Builds ear file.
+
 
 
