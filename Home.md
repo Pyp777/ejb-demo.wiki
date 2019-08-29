@@ -15,5 +15,8 @@ There is beans installation file install-jms.xml also.
 ### EJBDemoEAR
 Builds ear file.
 
+In folder /cfg is standalone.xml config for deploy under wildfly.
+
+All is build on the openshift by c2i into docker/openshift image.
 
 
