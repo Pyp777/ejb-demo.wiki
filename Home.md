@@ -19,4 +19,7 @@ In folder /cfg is standalone.xml config for deploy under wildfly.
 
 All is build on the openshift by c2i into docker/openshift image.
 
+Example servlet url
+http://ejb-demo-someejbs.apps.us-east-2.online-starter.openshift.com/EJBDemoWEB/BeanServlet
+or http://whatever/EJBDemoWEB/BeanServlet
 
