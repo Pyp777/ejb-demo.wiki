@@ -21,5 +21,5 @@ All is build on the openshift by c2i into docker/openshift image.
 
 Example servlet url
 http://ejb-demo-someejbs.apps.us-east-2.online-starter.openshift.com/EJBDemoWEB/BeanServlet
-or http://whatever/EJBDemoWEB/BeanServlet
+or simply http://whatever/EJBDemoWEB/BeanServlet
 
